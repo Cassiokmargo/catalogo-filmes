@@ -1,0 +1,50 @@
+.my_movies {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 24px;
+
+}
+
+.my_movies h1 {
+    margin-bottom: 14px;
+}
+
+.my_movies span {
+    font-size: 18px;
+
+}
+
+.my_movies ul {
+    width: 720px;
+}
+
+.my_movies ul li {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+}
+
+.my_movies div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.my_movies div a {
+    text-decoration: none;
+    color: #116feb;
+    margin-right: 14px;
+}
+
+.excluir {
+    background-color: #ff0000;
+    color: #ffffff;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
